@@ -1,5 +1,10 @@
 <!doctype html>
-<html lang="en"><head>
+<html lang="en"><head><script>
+// The invitation's Web Crypto password check requires HTTPS.
+if (location.protocol === "http:" && /^(www\.)?meand\.world$/.test(location.hostname)) {
+  location.replace("https://meand.world" + location.pathname + location.search + location.hash);
+}
+</script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#303526"><meta name="description" content="Meand.">
 <title>Meand</title>
